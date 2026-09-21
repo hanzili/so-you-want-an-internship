@@ -227,6 +227,7 @@ and seed fund) to help make that dream a reality.
 ## Keeping Track of Your Applications :pencil:
 
 * [Huntr](https://huntr.co/) - a web app that keeps track of every detail about
+* [ResumeAI](https://withresumeai.com/) - Free ATS checker (3/day anonymous, 10/day free account) + State of ATS 2026 (738 employers, 704 portal-verified; Workday 37.9%).
 your job applications - notes, dates, tasks, job descriptions, salaries, locations, company data and more.
 * [Airtable](https://airtable.com/templates/everyday-life/expXOCN6dkEb2oDim/job-hunting) - Airtable makes it easy
 to organize stuff,people, ideas and anything else you can imagine.
